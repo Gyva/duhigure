@@ -18,7 +18,7 @@ npm run dev   # requires nodemon
 npm start
 ```
 
-3. The server will initialize SQLite DB at `db/duhigure.db` and seed an admin user `admin` / `password`.
+3. The server will initialize SQLite DB at `db/duhigure.db` and seed an admin.
 
 ## API
 - POST /api/families { family_name, village, cell, sector, contact_phone }

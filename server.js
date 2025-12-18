@@ -24,6 +24,8 @@ const PORT = process.env.PORT || 3000;
 init().then(() => {
   app.listen(PORT, () => {
     console.log(`Server started on port ${PORT}`);
+    // display url and port
+    console.log(`Access the application at http://localhost:${PORT}`);
   });
 }).catch(err => {
   console.error('Failed to initialize DB', err);
